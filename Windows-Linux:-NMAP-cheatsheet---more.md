@@ -1,9 +1,9 @@
 ##  Notes:
 * The primary use of this document is the recreation of any command run during Lab 2.2  
 * nmap XXXX.XXXX.XXXX.XXXX  
-> -Vs =  
-> -p =  
-> -A =  
+> -sV = probe open ports and return status and version   
+> -p = port or port range  
+> -A =  enables OS detection, version detection, script scanning and traceroute(SWISS ARMY KNIFE BABY)  
 * In order to scan a port range, use -p combined with the range of ports like so:
 > nmap 10.0.17.44 -p 1-6000
 * Be wary of the OS guesses made by nmap during a scan.  Most of the guesses were close, but not quite there.  
