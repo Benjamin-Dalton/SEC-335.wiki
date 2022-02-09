@@ -13,3 +13,6 @@
 
 ## Reflection
 I found this lab to easier than expected, but incredibly useful.  I have experience with using nmap to find ports on IoT devices at the Leahy center, so I had an easier time as a result.  However, I had not run nmap many times against windows or ever used remmina.  The biggest point of retention from this lab has to be the options for nmap, since I doubt I will never not use them in the future.  
+
+Ben Dalton
+SEC-335
