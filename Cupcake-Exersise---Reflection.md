@@ -18,4 +18,4 @@ Spring 2022
 
 ### Reflection
 
-This lab was one of the heftier labs that was completed this semester, especially in regards to the shellshock vulnerability and the level of involvement on the part of the investigator.  Frankly, I am lucky that more than myself were looking for the exact version of CentOS since the OS detection used to figure out the general range of release was too constrictive.   
+This lab was one of the heftier labs that was completed this semester, especially in regards to the shellshock vulnerability and the level of involvement on the part of the investigator.  Frankly, I am lucky that more than myself were looking for the exact version of CentOS since the OS detection used to figure out the general range of release was too constrictive.  While having this much access to a website is not common, I think that these commands are going to serve me well as I learn and perform more.
